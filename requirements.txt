@@ -7,3 +7,6 @@ protobuf
 pwinput
 tabulate[widechars]
 tqdm
+flask
+flask_cors
+python-dotenv

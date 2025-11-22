@@ -1,0 +1,17 @@
+name: zotify-api
+services:
+  zotify:
+    image: zotify-api
+    container_name: zotify-api
+    build:
+      context: ../
+      dockerfile: Dockerfile.api
+    stdin_open: true
+    tty: true
+    ports:
+      - 4381:4381
+      - 4000:5000
+    volumes:
+      - "../downloads:/root/Music"
+      - "../env/config.json:/root/.config/zotify/config.json"
+      - "../env/credentials.json:/root/.local/share/zotify/credentials.json"
